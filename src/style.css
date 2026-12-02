@@ -107,8 +107,8 @@ nav li {
   margin-top: 38px;
 }
 
-.navi-link a{
- margin-right: 15px;
+.navi-link a {
+  margin-right: 15px;
 }
 
 .primary-link {
@@ -129,7 +129,7 @@ nav li {
   font-weight: bold;
 }
 
- .img-border {
+.img-border {
   border: 1px solid #b3b3b3;
 }
 
@@ -266,9 +266,7 @@ footer p a {
     font-size: 14px;
   }
 
-  .navi-link
-
-  .content-section {
+  .navi-link .content-section {
     padding: 33px 10px;
   }
 
@@ -293,7 +291,6 @@ footer p a {
     display: block;
     text-align: center;
   }
-
 
   .skill-section-title {
     margin-top: 15px;
